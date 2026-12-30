@@ -1,11 +1,11 @@
-function Child({ name, age, city }) {
+function Child({ vehicle, brand, mileage }) {
   return (
     <div>
-      <h2>Employee Details</h2>
+      <h2>Vehicle Details</h2>
 
-      <h3>Name: {name}</h3>
-      <h3>Age: {age}</h3>
-      <h3>City: {city}</h3>
+      <h3>Vehicle: {vehicle}</h3>
+      <h3>Brand: {brand}</h3>
+      <h3>Mileage: {mileage}</h3>
       <hr />
     </div>
   );
